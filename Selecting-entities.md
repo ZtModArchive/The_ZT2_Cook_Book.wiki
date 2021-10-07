@@ -26,3 +26,18 @@ include "modules/ZtModArchive/ArluqTools/scripts/arluq.lua"
 
 local animals = aq.collection.getMatch(animal)
 ```
+
+### Select the first animal from a list (table)
+
+```lua
+local firstanimal = resolveTable(animals[1].value) -- Lua indexing starts at 1
+```
+
+### Loop over each animal of a list (table)
+
+```lua
+local listCount = table.getn(animals)
+for i = 1, listCount, 1 do
+    local animal = resolveTable(animals[i].value)
+end
+```
