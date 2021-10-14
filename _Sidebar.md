@@ -1,3 +1,1 @@
 * [[Home]]
-  * [[Lua]]
-    * [[Selecting entities]]
