@@ -83,8 +83,6 @@ Build your mod into a `.z2f` or `.zip` and start up Zoo Tycoon 2 and adopt an an
 
 If nothing happened, that is intentional. This goes to show that Zoo Tycoon 2's logginf features are very limited. If you have programming experience, you might find this very unintuitive, but remember, your Zoo Tycoon 2 installation is probably a release build and not a development one, so logging being disabled isn't unconventional.
 
-Zoo Tycoon 2 doesn't have a good way to output logs for example, this is important to know.
-
 <details>
   <summary>Extra info</summary>
   
