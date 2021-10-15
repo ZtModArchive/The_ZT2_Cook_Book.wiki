@@ -104,14 +104,11 @@ Build your mod into a `.z2f` or `.zip` and start up Zoo Tycoon 2 and adopt an an
 
 If nothing happened, that is intentional. This goes to show that Zoo Tycoon 2's logginf features are very limited. If you have programming experience, you might find this very unintuitive, but remember, your Zoo Tycoon 2 installation is probably a release build and not a development one, so logging being disabled isn't unconventional.
 
-<details>
-<summary>Extra info</summary>
-
-```
-It is possible to see your printed output,
-but you will have to catch that output with an external program.
-```
-</details>
+> <details>
+> <summary>Extra info</summary>
+> It is possible to see your printed output,
+> but you will have to catch that output with an external program.
+> </details>
 
 So, how do we output information we want to see?
 
@@ -134,8 +131,7 @@ rebuild and test your mod, what is the result now?
 
 If all went well, you should get a zoo message once your place an animal.
 
-<details>
-<summary>Show possible answer</summary>
+> Possible answer
 
 ```lua
 include "scenario/scripts/misc.lua"
@@ -144,7 +140,7 @@ function Greeting ()
     displayZooMessageTextWithZoom("Hello from zoo messages!", 1, 30)
 end
 ```
-</details>
+
 </details>
 
 <details>
@@ -204,8 +200,7 @@ local name = animal:BFG_GET_ATTR_STRING("s_name")
 
 Now, let's try displaying a zoo message containing the text "Hello \<animal name\>".
 
-<details>
-<summary>Show possible answer</summary>
+> Possible answer
 
 ```lua
 include "scenario/scripts/misc.lua"
@@ -216,7 +211,7 @@ function Greeting (args)
     displayZooMessageTextWithZoom("Hello "..name, 1, 30)
 end
 ```
-</details>
+
 </details>
 
 <details>
@@ -224,8 +219,7 @@ end
 
 `displayZooMessageTextWithZoom()` accepts an optional fourth argument, which is an entity. Entities include guests, staff, and you guessed it, animals. The subject of the task is an animal, which means we can use the animal as a position marker for the zoo message.
 
-<details>
-<summary>Show possible answer</summary>
+> Possible answer
 
 ```lua
 include "scenario/scripts/misc.lua"
@@ -237,4 +231,3 @@ function Greeting (args)
 end
 ```
 </details>
-<details>
