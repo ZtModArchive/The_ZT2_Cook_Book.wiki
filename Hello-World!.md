@@ -113,6 +113,18 @@ rebuild and test your mod, what is the result now?
 
 If all went well, you should get a zoo message once your place an animal.
 
+<details>
+<summary>Show possible answer</summary>
+
+```lua
+include "scenario/scripts/misc.lua"
+
+function Greeting ()
+    displayZooMessageTextWithZoom("Hello from zoo messages!"..name, 1, 30)
+end
+```
+</details>
+
 ### Step 3: Hello, is it me you're looking for?
 
 Now what if we want to get info about the animal we just placed? We can access the animal's data from the Lua code.
@@ -168,3 +180,35 @@ local name = animal:BFG_GET_ATTR_STRING("s_name")
 ```
 
 Now, let's try displaying a zoo message containing the text "Hello \<animal name\>".
+
+<details>
+<summary>Show possible answer</summary>
+
+```lua
+include "scenario/scripts/misc.lua"
+
+function Greeting (args)
+    local animal = resolveTable(args[1].value)
+    local name = animal:BFG_GET_ATTR_STRING("s_name")
+    displayZooMessageTextWithZoom("Hello "..name, 1, 30)
+end
+```
+</details>
+
+### STep 4: Point-and-click adventure
+
+`displayZooMessageTextWithZoom()` accepts an optional fourth argument, which is an entity. Entities include guests, staff, and you guessed it, animals. The subject of the task is an animal, which means we can use the animal as a position marker for the zoo message.
+
+<details>
+<summary>Show possible answer</summary>
+
+```lua
+include "scenario/scripts/misc.lua"
+
+function Greeting (args)
+    local animal = resolveTable(args[1].value)
+    local name = animal:BFG_GET_ATTR_STRING("s_name")
+    displayZooMessageTextWithZoom("Hello "..name, 1, 30, animal)
+end
+```
+</details>
