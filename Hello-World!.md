@@ -169,4 +169,4 @@ local animal = resolveTable(args[1].value)
 local name = animal:BFG_GET_ATTR_STRING("s_name")
 ```
 
-Now, let's try displaying a zoo message containing the text "Hello <animal name>".
+Now, let's try displaying a zoo message containing the text "Hello \<animal name\>".
