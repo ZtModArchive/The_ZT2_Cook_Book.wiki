@@ -85,9 +85,7 @@ If you didn't catch the output of Zoo Tycoon 2 with another program, you will no
 
 Zoo Tycoon 2 doesn't have a good way to output logs for example, this is important to know.
 
-```
-Extra knowledge: It is possible to see your printed output, but you will have to catch that output with an external program. But that is for another module
-```
+Extra info: It is possible to see your printed output, but you will have to catch that output with an external program. But that is for another module
 
 So, how do we output information we want to see?
 
