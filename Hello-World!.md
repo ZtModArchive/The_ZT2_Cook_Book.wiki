@@ -162,3 +162,11 @@ And we need to resolve it.
 ```lua
 resolveTable(args[1].value)
 ```
+
+To get the name, we need to use this:
+```lua
+local animal = resolveTable(args[1].value)
+local name = animal:BFG_GET_ATTR_STRING("s_name")
+```
+
+Now, let's try displaying a zoo message containing the text "Hello <animal name>".
