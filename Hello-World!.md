@@ -81,7 +81,7 @@ In Lua we can output a text with the `print()` function. Call the `print()` func
 
 Build your mod into a `.z2f` or `.zip` and start up Zoo Tycoon 2 and adopt an animal, what happens?
 
-If you didn't catch the output of Zoo Tycoon 2 with another program, you will not see your print output. If you did, you will get `"Hello World!"` as output after you have closed the game.
+If nothing happened, that is intentional. This goes to show that Zoo Tycoon 2's logginf features are very limited. If you have programming experience, you might find this very unintuitive, but remember, your Zoo Tycoon 2 installation is probably a release build and not a development one, so logging being disabled isn't unconventional.
 
 Zoo Tycoon 2 doesn't have a good way to output logs for example, this is important to know.
 
