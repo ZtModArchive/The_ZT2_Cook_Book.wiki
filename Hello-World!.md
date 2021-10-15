@@ -36,7 +36,7 @@ Now, copy the following code and paste it into the file:
    <BFAITaskTemplate Name="HelloWorld" Priority="10" UniqueID="HelloWorld:Greeting">
       <BFAICreateData>
          <Subjects>
-            <Rock_Savannah_Medium_A />
+            <animal />
          </Subjects>
          <Targets>
             <self />
@@ -63,7 +63,7 @@ We want to reference a lua file and a function for this task, can you fill in th
 HINT: These attributes are from the `BFBehScript` element, as described in the Introduction.
 ```
 
-The task that is defined in the file we just made and filled will be executed when a Medium Savannah Rock exists in your zoo. This is important to know when we test our code in later steps.
+The task that is defined in the file we just made and filled will be executed when you place an animal in your zoo. This is important to know when we test our code in later steps.
 
 ### Step 2: The Lua code
 
@@ -79,13 +79,20 @@ end
 
 In Lua we can output a text with the `print()` function. Call the `print()` function with the string `"Hello World!"` as the first argument.
 
-Build your mod into a `.z2f` or `.zip` and start up Zoo Tycoon 2 and place down a Medium Savannah Rock, what happens?
+Build your mod into a `.z2f` or `.zip` and start up Zoo Tycoon 2 and adopt an animal, what happens?
 
 If you didn't catch the output of Zoo Tycoon 2 with another program, you will not see your print output. If you did, you will get `"Hello World!"` as output after you have closed the game.
 
 Zoo Tycoon 2 doesn't have a good way to output logs for example, this is important to know.
 
-Extra info: It is possible to see your printed output, but you will have to catch that output with an external program. But that is for another module
+<details>
+  <summary>Extra info</summary>
+  
+  ```
+  It is possible to see your printed output,
+  but you will have to catch that output with an external program.
+  ```
+</details>
 
 So, how do we output information we want to see?
 
@@ -106,6 +113,4 @@ include "scenario/scripts/misc.lua"
 
 rebuild and test your mod, what is the result now?
 
-If all went well, you should get a zoo message once your place a Medium Savannah Rock.
-
-This was "Hello World" in Zoo Tycoon 2 Lua modding.
+If all went well, you should get a zoo message once your place an animal.
