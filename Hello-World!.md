@@ -114,3 +114,51 @@ include "scenario/scripts/misc.lua"
 rebuild and test your mod, what is the result now?
 
 If all went well, you should get a zoo message once your place an animal.
+
+### Step 3: Hello, is it me you're looking for?
+
+Now what if we want to get info about the animal we just placed? We can access the animal's data from the Lua code.
+
+Look at this snippet from the `.tsk` file:
+
+```xml
+<BFAICreateData>
+    <Subjects>
+        <animal />
+    </Subjects>
+    <Targets>
+        <self />
+    </Targets>
+    <Objects></Objects>
+</BFAICreateData>
+```
+
+We can see `Subjects`, `Targets` and `Objects`. These are passed to our entrypoint as an argument. `Subjects` is the first index of this argument, `Targets` is the second and `Objects` is the third.
+
+We will take a look at the first argument: `Subjects`. Our subject is the animal.
+
+Let's change our function `Greeting` to have one parameter.
+
+```lua
+function Greeting (args)
+    
+end
+```
+
+Now we select the first index from `args`. Lua indexing starts at 1, in many other languages indexing starts at 0, so this might be some getting used to for some people.
+
+```lua
+args[1] -- selecting the first index of args
+```
+
+But, we are not ready yet. We need to get the value from the index.
+
+```lua
+args[1].value
+```
+
+And we need to resolve it.
+
+```lua
+resolveTable(args[1].value)
+```
