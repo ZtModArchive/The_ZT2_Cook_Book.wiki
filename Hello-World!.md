@@ -137,7 +137,7 @@ We can see `Subjects`, `Targets` and `Objects`. These are passed to our entrypoi
 
 We will take a look at the first argument: `Subjects`. Our subject is the animal.
 
-Let's change our function `Greeting` to have one parameter.
+Let's change our function `Greeting` to have one parameter named `args`.
 
 ```lua
 function Greeting (args)
