@@ -120,7 +120,7 @@ If all went well, you should get a zoo message once your place an animal.
 include "scenario/scripts/misc.lua"
 
 function Greeting ()
-    displayZooMessageTextWithZoom("Hello from zoo messages!"..name, 1, 30)
+    displayZooMessageTextWithZoom("Hello from zoo messages!", 1, 30)
 end
 ```
 </details>
