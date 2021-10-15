@@ -27,7 +27,7 @@ The most important attributes of this `BFBehScript` are:
 
 ### Step 1: The task file
 
-Let's create a file `HelloWorld.tsk` and put it in a `ai\tasks` folder.
+Let's create a file `HelloWorld.tsk` and put it in a `ai/tasks` folder.
 
 Now, copy the following code and paste it into the file:
 
