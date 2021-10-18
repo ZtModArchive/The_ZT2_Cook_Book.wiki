@@ -124,6 +124,11 @@ This function requires `scenario/scripts/misc.lua`.
 
 The second argument is the colour of the message and the third is how many seconds the message should stay displayed.
 
+Zoo message colour options:
+| -1  | 0     | 1     |
+|-----|-------|-------|
+| Red | White | Green |
+
 Add the following at the top of your script:
 ```lua
 include "scenario/scripts/misc.lua"
