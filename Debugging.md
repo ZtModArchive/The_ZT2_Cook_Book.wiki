@@ -44,4 +44,10 @@ tryCatch(
 )
 ```
 
-Now, throw an error inside our anonymous function.
+Now, create faulty code on purpose, we must find out if your exception handler works. You could for example use arithmetical functions on strings, or just call the `error()` function, which will manually throw an exception.
+
+```lua
+local arithmeticString = "this is a text" - "this is another text" -- throws exception
+local exception = error("Such devastation, this was in fact my intention.") -- throws exception
+-- any code after an exception is thrown will not be executed
+displayZooMessageTextWithZoom("Will this work? No, it won't.", 1, 30)
