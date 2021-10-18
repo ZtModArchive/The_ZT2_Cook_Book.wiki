@@ -51,3 +51,10 @@ local arithmeticString = "this is a text" - "this is another text" -- throws exc
 local exception = error("Such devastation, this was in fact my intention.") -- throws exception
 -- any code after an exception is thrown will not be executed
 displayZooMessageTextWithZoom("Will this work? No, it won't.", 1, 30)
+```
+
+## Step 3: It won't solve all your problems.
+
+`pcall()` is a very nice thing to have, but it doesn't always handle exceptions the way you would like it to happen. For example, what if your includes are wrong? includes are put above your code, so they aren't inside of our pseudo-try-catch block. there is no way the game will then catch that exception.
+
+Try it. mistype an include path and see what happens.
