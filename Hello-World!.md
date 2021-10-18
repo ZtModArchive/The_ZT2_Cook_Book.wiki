@@ -122,6 +122,8 @@ displayZooMessageTextWithZoom("Hello from zoo messages!", 1, 30)
 
 This function requires `scenario/scripts/misc.lua`.
 
+The second argument is the colour of the message and the third is how many seconds the message should stay displayed.
+
 Add the following at the top of your script:
 ```lua
 include "scenario/scripts/misc.lua"
@@ -218,6 +220,11 @@ end
 <summary>Step 4: Point-and-click adventure</summary>
 
 `displayZooMessageTextWithZoom()` accepts an optional fourth argument, which is an entity. Entities include guests, staff, and you guessed it, animals. The subject of the task is an animal, which means we can use the animal as a position marker for the zoo message.
+
+`displayZooMessageTextWithZoom()` Parameters:
+| Parameter 1 | Parameter 2 | Parameter 3  | Parameter 4 |
+|-------------|-------------|--------------|-------------|
+| Message     | Colour      | Display time | Location    |
 
 > Possible answer
 
