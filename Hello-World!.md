@@ -238,3 +238,15 @@ function Greeting (args)
 end
 ```
 </details>
+
+## Summary
+
+*   Zoo Tycoon 2 Lua scripts are linked to a task.
+*   Tasks may be defined in `.tsk` or `.beh` files.
+*   Lua scripts are assigned to a task in the `BFBehScript` element, with `file` being a path to your script file and `function` being your entrypoint.
+*   A Lua script entrypoint may accept values from the task as an argument
+*   The first argument given to the entrypoint is the Subject.
+*   The Second argument given to the entrypoint is the Target.
+*   The Third argument given to the entrypoint is an object.
+*   You can display data via `displayZooMessageTextWithZoom()`.
+*   You can set a message, colour, display time and location for `displayZooMessageTextWithZoom()`.
